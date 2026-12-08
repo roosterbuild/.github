@@ -1,14 +1,6 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/roosterbuild/.github/main/profile/rooster-logo.svg" alt="Rooster" height="56">
+  <img src="https://github.com/roosterbuild/.github/blob/main/rooster-brand-kit/social/github/repo-social-preview-1280x640-light.png?raw=true" alt="Rooster">
 </p>
-
-<h3 align="center">Orchestrate dbt without Airflow.</h3>
-
-<p align="center">
-  A self-hosted scheduler and control panel for dbt Core. One binary, no DAG code, no metadata database to babysit.
-</p>
-
----
 
 **Rooster** runs your dbt projects on a schedule and shows every model as it runs. When something breaks, it tells you exactly which node failed and why.
 
